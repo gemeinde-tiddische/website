@@ -2,7 +2,7 @@
 title: Michael Müller
 partei: CDU
 funktion: ''
-foto: /images/avatars/Michael_Mueller_1.jpg
+foto: ''
 email: ''
 telefon: ''
 weight: 90
