@@ -2,7 +2,7 @@
 title: Michael Krupke
 partei: CDU
 funktion: ''
-foto: /images/avatars/michael_krupke.webp
+foto: /images/avatars/Michael_Krupke_1.jpg
 email: ''
 telefon: ''
 weight: 70
