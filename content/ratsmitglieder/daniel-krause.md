@@ -1,9 +1,9 @@
 ---
 title: Daniel Krause
-weight: 10
 partei: SPD
 funktion: Bürgermeister
-foto: /images/avatars/Daniel_krause.webp
+foto: /images/avatars/Homepage_1.jpg
 email: gemeinde@tiddische.de
-telefon: "+49 5366 969943"
+telefon: +49 5366 969943
+weight: 10
 ---
