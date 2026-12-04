@@ -12,9 +12,7 @@ Am Sportplatz 11
 Bürgermeister Daniel Krause
 
 Steuernummer: 19/212/00283
-
 Finanzamt Gifhorn
-
 Umsatzsteuer-ID: DE466133493
 
 ## Kontakt
